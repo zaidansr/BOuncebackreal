@@ -16,7 +16,7 @@
     "pixelsRounding": true,
     "projectUuid": "ad08266e-af4e-413e-9270-ceb88eaa9b8e",
     "scaleMode": "nearest",
-    "sizeOnStartupMode": "adaptHeight",
+    "sizeOnStartupMode": "",
     "templateSlug": "starting-platformer-pixel",
     "version": "1.0.0",
     "name": "Bounce Back",
@@ -1665,6 +1665,22 @@
         "metadata": "",
         "name": "Kenney Pixel Square.ttf",
         "userAdded": false
+      },
+      {
+        "file": "assets/trigger.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "trigger",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite12.png\"}",
+        "name": "NewSprite12",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -2257,7 +2273,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.6897782140104759,
+        "zoomFactor": 1.061571430522041,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -2502,7 +2518,7 @@
           "name": "Platform_Ground",
           "persistentUuid": "8fae549c-67b0-4a02-8b3c-e91269be970f",
           "width": 184,
-          "x": 99,
+          "x": 100,
           "y": 463,
           "zOrder": 18,
           "numberProperties": [],
@@ -2570,8 +2586,8 @@
           "name": "Platform_Ground",
           "persistentUuid": "f2b75912-5054-4888-b9e6-fcf9adbc659d",
           "width": 111,
-          "x": 91,
-          "y": 254,
+          "x": 108,
+          "y": 252,
           "zOrder": 22,
           "numberProperties": [],
           "stringProperties": [],
@@ -2621,8 +2637,8 @@
           "name": "Platform_Ground",
           "persistentUuid": "d9541d86-6282-495e-9b37-e5278a99dc1b",
           "width": 111,
-          "x": 253,
-          "y": 303,
+          "x": 258,
+          "y": 307,
           "zOrder": 22,
           "numberProperties": [],
           "stringProperties": [],
@@ -2731,31 +2747,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 17,
-          "keepRatio": true,
-          "layer": "",
-          "name": "D2",
-          "persistentUuid": "12d012f6-d2b0-44f3-bea1-e0bd6924eb08",
-          "width": 113,
-          "x": 93,
-          "y": 373,
-          "zOrder": -2,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
           "height": 55,
           "keepRatio": true,
           "layer": "",
           "name": "Platform_Ground",
           "persistentUuid": "578230ea-a543-4dc8-9743-f83ab3be139b",
-          "width": 13,
-          "x": 212,
-          "y": 338,
+          "width": 16,
+          "x": 225,
+          "y": 309,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -2770,8 +2769,8 @@
           "layer": "",
           "name": "Platform_Ground",
           "persistentUuid": "3be6a142-21fa-447e-8324-b38df1c4416e",
-          "width": 71,
-          "x": 12,
+          "width": 34,
+          "x": 54,
           "y": 311,
           "zOrder": 28,
           "numberProperties": [],
@@ -2788,8 +2787,8 @@
           "name": "S",
           "persistentUuid": "13967ddc-3d5d-4cce-9a8b-9cf39b4ef83a",
           "width": 31,
-          "x": -76,
-          "y": 387,
+          "x": -21,
+          "y": 481,
           "zOrder": 25,
           "numberProperties": [],
           "stringProperties": [],
@@ -2804,9 +2803,9 @@
           "layer": "",
           "name": "Platform_Ground",
           "persistentUuid": "8869c849-5678-4da2-afe9-4146259b0ff6",
-          "width": 111,
-          "x": 127,
-          "y": 436,
+          "width": 110,
+          "x": 154,
+          "y": 486,
           "zOrder": 22,
           "numberProperties": [],
           "stringProperties": [],
@@ -2821,9 +2820,9 @@
           "layer": "",
           "name": "OperatorPlusBitmapText",
           "persistentUuid": "c533b958-0ac0-42a1-a9d9-67f898fa6e4a",
-          "width": 120,
-          "x": -46,
-          "y": 396,
+          "width": 110,
+          "x": -45,
+          "y": 373,
           "zOrder": 29,
           "numberProperties": [],
           "stringProperties": [],
@@ -2907,8 +2906,8 @@
           "name": "Platform_Ground",
           "persistentUuid": "4bfc6783-4a55-447b-ac42-d99cd0a4fd1c",
           "width": 111,
-          "x": 58,
-          "y": 436,
+          "x": 82,
+          "y": 503,
           "zOrder": 22,
           "numberProperties": [],
           "stringProperties": [],
@@ -2986,14 +2985,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 14,
+          "height": 19,
           "keepRatio": true,
           "layer": "",
           "name": "OperatorPlusBitmapText2",
           "persistentUuid": "5b04bf7a-5e00-4ff1-8c63-fb71237e11ee",
-          "width": 143,
-          "x": -79,
-          "y": 377,
+          "width": 139,
+          "x": -83,
+          "y": 465,
           "zOrder": 33,
           "numberProperties": [],
           "stringProperties": [],
@@ -3008,9 +3007,9 @@
           "layer": "",
           "name": "Platform_Ground",
           "persistentUuid": "b240b98d-690e-4211-9fbb-abc0d48bf4c1",
-          "width": 111,
-          "x": -28,
-          "y": 387,
+          "width": 64,
+          "x": 23,
+          "y": 386,
           "zOrder": 22,
           "numberProperties": [],
           "stringProperties": [],
@@ -3025,8 +3024,8 @@
           "layer": "",
           "name": "Platform_Ground",
           "persistentUuid": "86709073-de32-4692-805d-a1f5e8eb786c",
-          "width": 135,
-          "x": -88,
+          "width": 154,
+          "x": -103,
           "y": -47,
           "zOrder": 22,
           "numberProperties": [],
@@ -3145,8 +3144,8 @@
           "name": "Platform_Ground",
           "persistentUuid": "0343fb53-f66b-460b-a606-1a3bc71082cb",
           "width": 18,
-          "x": 71,
-          "y": -167,
+          "x": 75,
+          "y": -173,
           "zOrder": 40,
           "numberProperties": [],
           "stringProperties": [],
@@ -3162,8 +3161,8 @@
           "name": "Platform_Ground",
           "persistentUuid": "e9fb98d9-e610-496c-9bbe-28a6f86d88c7",
           "width": 156,
-          "x": 33,
-          "y": -238,
+          "x": 40,
+          "y": -237,
           "zOrder": 42,
           "numberProperties": [],
           "stringProperties": [],
@@ -3178,9 +3177,9 @@
           "layer": "",
           "name": "Platform_Ground",
           "persistentUuid": "20ebe0b1-8862-4de8-8342-21177f9d830e",
-          "width": 148,
-          "x": 43,
-          "y": -183,
+          "width": 153,
+          "x": 20,
+          "y": -182,
           "zOrder": 43,
           "numberProperties": [],
           "stringProperties": [],
@@ -3196,8 +3195,8 @@
           "name": "Coins",
           "persistentUuid": "218d2094-816c-4b8f-aa44-ccf4cba3f95a",
           "width": 12,
-          "x": 72,
-          "y": -201,
+          "x": 86,
+          "y": -200,
           "zOrder": 44,
           "numberProperties": [],
           "stringProperties": [],
@@ -3213,7 +3212,7 @@
           "name": "Coins",
           "persistentUuid": "6d32a01b-8631-428e-a8dc-51f9b9dbc021",
           "width": 12,
-          "x": 144,
+          "x": 139,
           "y": -200,
           "zOrder": 44,
           "numberProperties": [],
@@ -3230,8 +3229,8 @@
           "name": "Platform_Ground",
           "persistentUuid": "8f95ac02-3124-451d-832f-d5a934be408a",
           "width": 18,
-          "x": 136,
-          "y": -170,
+          "x": 138,
+          "y": -174,
           "zOrder": 45,
           "numberProperties": [],
           "stringProperties": [],
@@ -3273,14 +3272,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 14,
+          "height": 18,
           "keepRatio": true,
           "layer": "",
           "name": "Coins",
           "persistentUuid": "5aeefc10-5df6-4942-aa2c-b07294f8e851",
-          "width": 15,
-          "x": -12,
-          "y": 185,
+          "width": 19,
+          "x": 11,
+          "y": 190,
           "zOrder": 31,
           "numberProperties": [],
           "stringProperties": [],
@@ -3296,8 +3295,8 @@
           "name": "Coins",
           "persistentUuid": "91a5fc95-5fd7-4831-b6a1-394964c71108",
           "width": 15,
-          "x": -12,
-          "y": 169,
+          "x": 12,
+          "y": 160,
           "zOrder": 31,
           "numberProperties": [],
           "stringProperties": [],
@@ -3392,14 +3391,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 55,
+          "height": 38,
           "keepRatio": true,
           "layer": "",
           "name": "Platform_Ground",
           "persistentUuid": "c3eae3b3-2aa2-4065-9fd8-21467967d396",
           "width": 157,
-          "x": 68,
-          "y": 311,
+          "x": 69,
+          "y": 308,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -3414,9 +3413,9 @@
           "layer": "",
           "name": "Platform_Ground",
           "persistentUuid": "4a7d150b-58f0-4a53-ab97-7402c4e8dc2c",
-          "width": 140,
-          "x": 131,
-          "y": 346,
+          "width": 242,
+          "x": 59,
+          "y": 307,
           "zOrder": 22,
           "numberProperties": [],
           "stringProperties": [],
@@ -3584,7 +3583,7 @@
           "name": "Platform_Ground",
           "persistentUuid": "a1d8edca-2eee-46ba-80aa-e2b1fef04d41",
           "width": 96,
-          "x": -78,
+          "x": -100,
           "y": -308,
           "zOrder": 55,
           "numberProperties": [],
@@ -3890,7 +3889,7 @@
           "name": "Platform_Ground",
           "persistentUuid": "cf9eebe3-6ad8-42a9-bbf7-4ef090eb63a7",
           "width": 131,
-          "x": 35,
+          "x": 39,
           "y": -307,
           "zOrder": 60,
           "numberProperties": [],
@@ -3980,6 +3979,397 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 132,
+          "keepRatio": true,
+          "layer": "",
+          "name": "trigger",
+          "persistentUuid": "8a5d1c35-8569-427e-8bd8-c8c54db128e3",
+          "width": 163,
+          "x": 225,
+          "y": 177,
+          "zOrder": 62,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 90,
+          "customSize": true,
+          "depth": 2,
+          "height": 7,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Platform_Ground",
+          "persistentUuid": "c949a2cd-d721-4907-bab5-9b963973470e",
+          "width": 68,
+          "x": 187,
+          "y": 282,
+          "zOrder": 22,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 23,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Bounce_back",
+          "persistentUuid": "25f9c864-0ce7-4b06-a520-9a7714823ce0",
+          "width": 149,
+          "x": 239,
+          "y": 211,
+          "zOrder": 63,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 26,
+          "keepRatio": true,
+          "layer": "",
+          "name": "S",
+          "persistentUuid": "6a2651f9-c4d9-47f9-ac53-8f0a8aefe114",
+          "width": 24,
+          "x": -70,
+          "y": 367,
+          "zOrder": 65,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 32,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Platform_Ground",
+          "persistentUuid": "8101454e-df3c-4250-b4f3-ea9b19ddc58a",
+          "width": 117,
+          "x": 128,
+          "y": 445,
+          "zOrder": 66,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "spacetodash",
+          "persistentUuid": "e4eaca54-bf6a-47d3-8906-4c312eed0f3f",
+          "width": 134,
+          "x": 96,
+          "y": 351,
+          "zOrder": 69,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "D2",
+          "persistentUuid": "4633a6bc-811c-4600-90ad-3c3269b7b9ec",
+          "width": 65,
+          "x": 153,
+          "y": 351,
+          "zOrder": -7,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "D2",
+          "persistentUuid": "c95478fd-f6d5-4449-94e3-491ba6836358",
+          "width": 65,
+          "x": 156,
+          "y": 351,
+          "zOrder": 68,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 12,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "a517b4f1-9fbc-4de4-a75d-5d6e55c1ea70",
+          "width": 12,
+          "x": 122,
+          "y": -200,
+          "zOrder": 44,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 12,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "63478207-4c2f-4e18-8488-5d568febb09a",
+          "width": 12,
+          "x": 104,
+          "y": -200,
+          "zOrder": 44,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 12,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "656d0a3c-b4e1-452c-b578-96f165af7f17",
+          "width": 12,
+          "x": 68,
+          "y": -200,
+          "zOrder": 44,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 12,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "f7e6794d-d750-40ee-b95d-eb4ba0c19675",
+          "width": 12,
+          "x": 159,
+          "y": -200,
+          "zOrder": 44,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 12,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "cdf04ad3-187a-43aa-ad95-d345b3269d6a",
+          "width": 12,
+          "x": 49,
+          "y": -199,
+          "zOrder": 44,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "26875a9f-82db-4413-83a9-6091c8a6f20d",
+          "width": 19,
+          "x": 113,
+          "y": 272,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "8545c909-d6e1-4b56-8495-0e098518d505",
+          "width": 19,
+          "x": 35,
+          "y": 189,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "1563de40-5dcd-492c-93a3-1bc158cc0247",
+          "width": 19,
+          "x": 167,
+          "y": 272,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "131fde7f-83cb-4256-be73-b67a266003d8",
+          "width": 19,
+          "x": 91,
+          "y": 189,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "31360c96-1c7b-4677-9fd9-809302c3ef0f",
+          "width": 19,
+          "x": 64,
+          "y": 190,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 14,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "dec8887c-f17a-483c-9d7e-99325fe684f3",
+          "width": 15,
+          "x": 189,
+          "y": 64,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 14,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "848d2bb4-9b17-452f-8a1d-eb6cb8dba02a",
+          "width": 15,
+          "x": 188,
+          "y": 24,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 14,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "d8f8700c-cf8f-485b-b24b-3ab9912ae786",
+          "width": 15,
+          "x": 186,
+          "y": -22,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 14,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "fb5dad85-a60a-4e6c-84bb-98f617d2f666",
+          "width": 15,
+          "x": 340,
+          "y": -182,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 12,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Coins",
+          "persistentUuid": "10b0412e-758f-4781-8008-4e89b26474c1",
+          "width": 12,
+          "x": 5,
+          "y": -406,
+          "zOrder": 44,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -4008,7 +4398,7 @@
               "DashInitialSpeed": 1500,
               "DashSustainDurationMin": 0,
               "DashSustainDurationMax": 0.25,
-              "DashSustainAcceleration": 1800,
+              "DashSustainAcceleration": 400,
               "DashSustainSpeedMax": 600,
               "DashSustainGravity": 0,
               "DashDecceleration": 700,
@@ -4049,9 +4439,9 @@
               "JumpButton": "A"
             },
             {
-              "gravity": 600,
               "name": "PlatformerObject",
               "type": "PlatformBehavior::PlatformerObjectBehavior",
+              "gravity": 600,
               "xGrabTolerance": 0,
               "acceleration": 600,
               "deceleration": 100,
@@ -4876,9 +5266,9 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": false,
               "name": "Platform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
               "yGrabOffset": 0,
               "platformType": "NormalPlatform"
             }
@@ -5166,7 +5556,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "NewSprite10",
+                      "image": "NewSprite12",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -5235,9 +5625,9 @@
           "effects": [],
           "behaviors": [],
           "content": {
-            "text": "Stay still and ",
+            "text": "Stay still and press     ",
             "opacity": 255,
-            "scale": 0.4,
+            "scale": 0.8,
             "fontSize": 20,
             "tint": "05;0;000",
             "bitmapFontResourceName": "assets\\8BitOperatorPlus8Regular_Edited.fnt",
@@ -5492,6 +5882,7 @@
           "bold": false,
           "italic": false,
           "name": "HudTimer",
+          "persistentUuid": "b4ec675f-3ec7-4773-9d07-56859ab82a9e",
           "smoothed": true,
           "type": "TextObject::Text",
           "underlined": false,
@@ -5572,6 +5963,89 @@
             "lineHeight": 0,
             "color": "255;255;255"
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "trigger",
+          "persistentUuid": "90768554-36c0-4557-bc13-049a510c99cd",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "trigger",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "trigger",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "4823f168c941818ff4e0396fc6a3ccec2dc18ade7d350364d57d4f8f096cc9b9",
+          "name": "Bounce_back",
+          "persistentUuid": "afae2d12-13fc-426c-84fd-dc2a476fd05a",
+          "type": "BitmapText::BitmapTextObject",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "content": {
+            "text": "Don't give up! BOUNCE BACK!😂",
+            "opacity": 255,
+            "scale": 1,
+            "fontSize": 20,
+            "tint": "255;255;255",
+            "bitmapFontResourceName": "assets\\8BitOperatorPlus8Regular_Edited.fnt",
+            "textureAtlasResourceName": "assets\\8BitOperatorPlus8Regular_Edited.png",
+            "align": "left",
+            "verticalTextAlignment": "top"
+          }
+        },
+        {
+          "assetStoreId": "4823f168c941818ff4e0396fc6a3ccec2dc18ade7d350364d57d4f8f096cc9b9",
+          "name": "spacetodash",
+          "persistentUuid": "cc81fe3b-1f7b-4e20-8f1f-b2b035de2618",
+          "type": "BitmapText::BitmapTextObject",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "content": {
+            "text": "Press space to dash horizontally!",
+            "opacity": 255,
+            "scale": 0.8,
+            "fontSize": 20,
+            "tint": "05;0;000",
+            "bitmapFontResourceName": "assets\\8BitOperatorPlus8Regular_Edited.fnt",
+            "textureAtlasResourceName": "assets\\8BitOperatorPlus8Regular_Edited.png",
+            "align": "left",
+            "verticalTextAlignment": "top"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -5623,6 +6097,9 @@
             "objectName": "OperatorPlusBitmapText2"
           },
           {
+            "objectName": "spacetodash"
+          },
+          {
             "objectName": "CoinHint"
           },
           {
@@ -5630,6 +6107,12 @@
           },
           {
             "objectName": "HudCoins"
+          },
+          {
+            "objectName": "trigger"
+          },
+          {
+            "objectName": "Bounce_back"
           }
         ]
       },
@@ -5731,6 +6214,14 @@
                 "yes",
                 "MusicVolume",
                 "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Bounce_back"
               ]
             }
           ]
@@ -6391,6 +6882,62 @@
                 "Text",
                 "=",
                 "\"COINS \" + ToString(TotalCoins - SceneInstancesCount(Coins)) + \"/\" + ToString(TotalCoins)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "Ball",
+                "trigger",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "Bounce_back",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": true,
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "Ball",
+                "trigger",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Bounce_back"
               ]
             }
           ]
