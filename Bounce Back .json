@@ -2683,7 +2683,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 1.8046714318874986,
+        "zoomFactor": 1.2952916551236662,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -5708,7 +5708,7 @@
           "persistentUuid": "ad8b34ad-7bd5-4406-877c-e78c98176389",
           "width": 1536,
           "x": -544,
-          "y": -1088,
+          "y": -1152,
           "zOrder": -6,
           "numberProperties": [],
           "stringProperties": [],
@@ -5724,8 +5724,8 @@
           "name": "StartKeybinds",
           "persistentUuid": "d1f25878-42d7-4111-8ebb-58c6d67d2a07",
           "width": 960,
-          "x": -192,
-          "y": -768,
+          "x": -288,
+          "y": 288,
           "zOrder": 100,
           "numberProperties": [],
           "stringProperties": [],
@@ -8743,10 +8743,10 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "A / D OR LEFT / RIGHT: MOVE\nSPACE / UP / LEFT CLICK: DASH\nHOLD W / S, RELEASE TO JUMP. R: RESTART",
+          "string": "A / D OR LEFT / RIGHT: MOVE\nSPACE / UP / LEFT CLICK: DASH\nHOLD W / S  TO JUMP. \nR: RESTART",
           "font": "Kenney Pixel Square.ttf",
           "textAlignment": "left",
-          "characterSize": 35,
+          "characterSize": 10,
           "color": {
             "b": 255,
             "g": 255,
@@ -8766,11 +8766,11 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "A / D OR LEFT / RIGHT: MOVE\nSPACE / UP / LEFT CLICK: DASH\nHOLD W / S, RELEASE TO JUMP. R: RESTART",
+            "text": "A / D OR LEFT / RIGHT: MOVE\nSPACE / UP / LEFT CLICK: DASH\nHOLD W / S  TO JUMP. \nR: RESTART",
             "font": "Kenney Pixel Square.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
-            "characterSize": 35,
+            "characterSize": 10,
             "lineHeight": 0,
             "color": "255;255;255"
           }
@@ -9522,7 +9522,7 @@
       },
       "events": [
         {
-          "aiGeneratedEventId": "01M8YFB1XB6P6AS8R7WS12SF09",
+          "aiGeneratedEventId": "01M8YJ5AJWYB2NWCEQHFXZJ8MK",
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
@@ -9629,13 +9629,13 @@
             },
             {
               "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
               },
               "parameters": [
                 "Coins",
                 "Animation",
                 "=",
-                "\"assets\\StartingPixelCoin\""
+                "0"
               ]
             },
             {
@@ -11589,7 +11589,7 @@
           "parameters": []
         },
         {
-          "aiGeneratedEventId": "01M8YH6CHTJAVDPEXGMTS2S26C",
+          "aiGeneratedEventId": "01M8YJ5AJWYB2NWCEQHFXZJ8MK",
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
@@ -11637,18 +11637,26 @@
                 "CoinHint",
                 "Ball.CenterX() - 90",
                 "Ball.CenterY() + 30",
-                "\"\""
+                ""
               ]
             },
             {
               "type": {
-                "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                "value": "TextObject::WrappingWidth"
               },
               "parameters": [
                 "CoinHint",
-                "Resizable",
                 "=",
                 "180"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::SetWrapping"
+              },
+              "parameters": [
+                "CoinHint",
+                "yes"
               ]
             },
             {
@@ -15462,6 +15470,30 @@
         "harness.assert(harness.getObjects(\"GhostRecordStatus\")[0].text===\"CREATOR 70.20s\",\"Target time displays correctly\");",
         "}"
       ]
+    },
+    {
+      "description": "",
+      "lastRunAt": 1796322023282,
+      "lastRunDurationMs": 1408,
+      "lastRunFramesExecuted": 11,
+      "lastRunStatus": "passed",
+      "name": "Valid coin animation and exit hint actions",
+      "type": "gameplay",
+      "source": [
+        "await harness.goToScene(\"Game Scene\");await harness.stepFrames(2);",
+        "const coin=harness.getObjects(\"Coins\")[0];",
+        "harness.assert(harness.getRuntimeObject(coin.id).getAnimationIndex()===0,\"Coins select an existing animation\");",
+        "const start=harness.getRuntimeObject(coin.id).getAnimationFrame();",
+        "await harness.stepFrames(6);",
+        "harness.assert(harness.getRuntimeObject(coin.id).getAnimationFrame()!==start,\"Coin animation advances\");",
+        "const b=harness.getObjects(\"Ball\")[0],door=harness.getObjects(\"door\")[0];",
+        "harness.setObjectPosition(b.id,door.x+20,door.y+30);await harness.stepFrames(2);",
+        "const hint=harness.getObjects(\"CoinHint\")[0];",
+        "harness.assert(!!hint&&hint.text===\"COLLECT ALL THE COINS!\",\"Locked exit displays reminder\");",
+        "harness.assert(hint.width===180,\"Reminder uses supported wrapping width\");",
+        "harness.assert(harness.getSceneName()===\"Game Scene\",\"Exit still requires coins\");",
+        ""
+      ]
     }
   ],
   "testsFolderStructure": {
@@ -15517,6 +15549,9 @@
       },
       {
         "itemName": "Embedded creator run replay"
+      },
+      {
+        "itemName": "Valid coin animation and exit hint actions"
       }
     ]
   },
